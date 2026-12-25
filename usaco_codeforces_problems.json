@@ -880,6 +880,11 @@
     "usaco_link": "https://usaco.guide/general/fast-io"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1365/problem/D",
+    "topic": "Flood Fill",
+    "usaco_link": "https://usaco.guide/silver/flood-fill"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1387/problem/A",
     "topic": "Graph Traversal",
     "usaco_link": "https://usaco.guide/silver/graph-traversal"
@@ -1093,6 +1098,11 @@
     "codeforces_link": "https://codeforces.com/gym/104520/problem/H",
     "topic": "Introduction to Sorting",
     "usaco_link": "https://usaco.guide/bronze/intro-sorting"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/860/problem/D",
+    "topic": "Introduction to Tree Algorithms",
+    "usaco_link": "https://usaco.guide/silver/intro-tree"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1416/problem/D",
