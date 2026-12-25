@@ -45,6 +45,46 @@
     "usaco_link": "https://usaco.guide/bronze/intro-complete"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1201/problem/C",
+    "topic": "Binary Search",
+    "usaco_link": "https://usaco.guide/silver/binary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1486/problem/D",
+    "topic": "Binary Search",
+    "usaco_link": "https://usaco.guide/silver/binary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1520/problem/F1",
+    "topic": "Binary Search",
+    "usaco_link": "https://usaco.guide/silver/binary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1866/problem/G",
+    "topic": "Binary Search",
+    "usaco_link": "https://usaco.guide/silver/binary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/782/problem/B",
+    "topic": "Binary Search",
+    "usaco_link": "https://usaco.guide/silver/binary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/847/problem/E",
+    "topic": "Binary Search",
+    "usaco_link": "https://usaco.guide/silver/binary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1117/C",
+    "topic": "Binary Search",
+    "usaco_link": "https://usaco.guide/silver/binary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/818/F",
+    "topic": "Binary Search",
+    "usaco_link": "https://usaco.guide/silver/binary-search"
+  },
+  {
     "codeforces_link": "https://codeforces.com/problemset/problem/581/D",
     "topic": "Casework",
     "usaco_link": "https://usaco.guide/bronze/casework"
@@ -53,6 +93,31 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/581/D",
     "topic": "Complete Search with Recursion",
     "usaco_link": "https://usaco.guide/bronze/complete-rec"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102951/problem/D",
+    "topic": "Custom Comparators and Coordinate Compression",
+    "usaco_link": "https://usaco.guide/silver/sorting-custom"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1000/C",
+    "topic": "Custom Comparators and Coordinate Compression",
+    "usaco_link": "https://usaco.guide/silver/sorting-custom"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1472/E",
+    "topic": "Custom Comparators and Coordinate Compression",
+    "usaco_link": "https://usaco.guide/silver/sorting-custom"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1478/C",
+    "topic": "Custom Comparators and Coordinate Compression",
+    "usaco_link": "https://usaco.guide/silver/sorting-custom"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/632/C",
+    "topic": "Custom Comparators and Coordinate Compression",
+    "usaco_link": "https://usaco.guide/silver/sorting-custom"
   },
   {
     "codeforces_link": "https://codeforces.com/problemset/problem/231/A",
@@ -73,6 +138,31 @@
     "codeforces_link": "https://codeforces.com/contest/546/problem/D",
     "topic": "Fast Input & Output",
     "usaco_link": "https://usaco.guide/general/fast-io"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1783/problem/C",
+    "topic": "Greedy Algorithms with Sorting",
+    "usaco_link": "https://usaco.guide/silver/greedy-sorting"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/321/problem/B",
+    "topic": "Greedy Algorithms with Sorting",
+    "usaco_link": "https://usaco.guide/silver/greedy-sorting"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/762/problem/B",
+    "topic": "Greedy Algorithms with Sorting",
+    "usaco_link": "https://usaco.guide/silver/greedy-sorting"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102951/problem/B",
+    "topic": "Greedy Algorithms with Sorting",
+    "usaco_link": "https://usaco.guide/silver/greedy-sorting"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1158/A",
+    "topic": "Greedy Algorithms with Sorting",
+    "usaco_link": "https://usaco.guide/silver/greedy-sorting"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1017/problem/D",
@@ -183,6 +273,31 @@
     "codeforces_link": "https://codeforces.com/gym/104520/problem/H",
     "topic": "Introduction to Sorting",
     "usaco_link": "https://usaco.guide/bronze/intro-sorting"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1428/problem/E",
+    "topic": "Priority Queues",
+    "usaco_link": "https://usaco.guide/silver/priority-queues"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2085/problem/D",
+    "topic": "Priority Queues",
+    "usaco_link": "https://usaco.guide/silver/priority-queues"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/104002/problem/E",
+    "topic": "Priority Queues",
+    "usaco_link": "https://usaco.guide/silver/priority-queues"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1805/F1",
+    "topic": "Priority Queues",
+    "usaco_link": "https://usaco.guide/silver/priority-queues"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/2257/E",
+    "topic": "Priority Queues",
+    "usaco_link": "https://usaco.guide/silver/priority-queues"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1216/problem/C",
