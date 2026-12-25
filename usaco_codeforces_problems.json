@@ -245,6 +245,36 @@
     "usaco_link": "https://usaco.guide/gold/gold-conclusion"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1217/problem/E",
+    "topic": "Additional Practice for USACO Platinum",
+    "usaco_link": "https://usaco.guide/plat/plat-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1304/problem/F2",
+    "topic": "Additional Practice for USACO Platinum",
+    "usaco_link": "https://usaco.guide/plat/plat-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/555/problem/E",
+    "topic": "Additional Practice for USACO Platinum",
+    "usaco_link": "https://usaco.guide/plat/plat-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/103470/problem/G",
+    "topic": "Additional Practice for USACO Platinum",
+    "usaco_link": "https://usaco.guide/plat/plat-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/793/F",
+    "topic": "Additional Practice for USACO Platinum",
+    "usaco_link": "https://usaco.guide/plat/plat-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/932/F",
+    "topic": "Additional Practice for USACO Platinum",
+    "usaco_link": "https://usaco.guide/plat/plat-conclusion"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1077/problem/D",
     "topic": "Additional Practice for USACO Silver",
     "usaco_link": "https://usaco.guide/silver/silver-conclusion"
@@ -580,6 +610,36 @@
     "usaco_link": "https://usaco.guide/bronze/casework"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1140/problem/G",
+    "topic": "Centroid Decomposition",
+    "usaco_link": "https://usaco.guide/plat/centroid"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1387/problem/B2",
+    "topic": "Centroid Decomposition",
+    "usaco_link": "https://usaco.guide/plat/centroid"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/321/problem/C",
+    "topic": "Centroid Decomposition",
+    "usaco_link": "https://usaco.guide/plat/centroid"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/715/problem/C",
+    "topic": "Centroid Decomposition",
+    "usaco_link": "https://usaco.guide/plat/centroid"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/776/problem/F",
+    "topic": "Centroid Decomposition",
+    "usaco_link": "https://usaco.guide/plat/centroid"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/342/E",
+    "topic": "Centroid Decomposition",
+    "usaco_link": "https://usaco.guide/plat/centroid"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1462/problem/E2",
     "topic": "Combinatorics",
     "usaco_link": "https://usaco.guide/gold/combo"
@@ -835,6 +895,16 @@
     "usaco_link": "https://usaco.guide/gold/hashing"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1017/problem/G",
+    "topic": "Heavy-Light Decomposition",
+    "usaco_link": "https://usaco.guide/plat/hld"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1254/problem/D",
+    "topic": "Heavy-Light Decomposition",
+    "usaco_link": "https://usaco.guide/plat/hld"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1017/problem/D",
     "topic": "Intro to Bitwise Operators",
     "usaco_link": "https://usaco.guide/silver/intro-bitwise"
@@ -1078,6 +1148,16 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/1555/B",
     "topic": "Rectangle Geometry",
     "usaco_link": "https://usaco.guide/bronze/rect-geo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1923/problem/E",
+    "topic": "Small-To-Large Merging",
+    "usaco_link": "https://usaco.guide/plat/merging"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/600/problem/E",
+    "topic": "Small-To-Large Merging",
+    "usaco_link": "https://usaco.guide/plat/merging"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1017/problem/G",
