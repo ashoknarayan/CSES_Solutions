@@ -40,6 +40,21 @@
     "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
   },
   {
+    "codeforces_link": "https://codeforces.com/gym/102951/problem/A",
+    "topic": "Basic Complete Search",
+    "usaco_link": "https://usaco.guide/bronze/intro-complete"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/581/D",
+    "topic": "Casework",
+    "usaco_link": "https://usaco.guide/bronze/casework"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/581/D",
+    "topic": "Complete Search with Recursion",
+    "usaco_link": "https://usaco.guide/bronze/complete-rec"
+  },
+  {
     "codeforces_link": "https://codeforces.com/problemset/problem/231/A",
     "topic": "Expected Knowledge",
     "usaco_link": "https://usaco.guide/general/expected-knowledge"
