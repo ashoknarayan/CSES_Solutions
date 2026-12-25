@@ -790,6 +790,11 @@
     "usaco_link": "https://usaco.guide/gold/digit-dp"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/468/problem/B",
+    "topic": "Disjoint Set Union",
+    "usaco_link": "https://usaco.guide/gold/dsu"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/321/problem/E",
     "topic": "Divide & Conquer - DP",
     "usaco_link": "https://usaco.guide/plat/DC-DP"
@@ -1275,6 +1280,11 @@
     "usaco_link": "https://usaco.guide/gold/ternary-search"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1181/problem/D",
+    "topic": "Point Update Range Sum",
+    "usaco_link": "https://usaco.guide/gold/PURS"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1428/problem/E",
     "topic": "Priority Queues",
     "usaco_link": "https://usaco.guide/silver/priority-queues"
@@ -1313,6 +1323,21 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/1555/B",
     "topic": "Rectangle Geometry",
     "usaco_link": "https://usaco.guide/bronze/rect-geo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1627/problem/E",
+    "topic": "Shortest Paths with Non-Negative Edge Weights",
+    "usaco_link": "https://usaco.guide/gold/shortest-paths"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2109/problem/D",
+    "topic": "Shortest Paths with Unweighted Edges",
+    "usaco_link": "https://usaco.guide/gold/unweighted-shortest-paths"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/616/problem/D",
+    "topic": "Sliding Window",
+    "usaco_link": "https://usaco.guide/gold/sliding-window"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1923/problem/E",
