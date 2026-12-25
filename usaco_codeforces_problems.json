@@ -535,6 +535,46 @@
     "usaco_link": "https://usaco.guide/bronze/intro-complete"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1000/problem/G",
+    "topic": "Binary Jumping",
+    "usaco_link": "https://usaco.guide/plat/binary-jump"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1051/problem/F",
+    "topic": "Binary Jumping",
+    "usaco_link": "https://usaco.guide/plat/binary-jump"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1140/problem/G",
+    "topic": "Binary Jumping",
+    "usaco_link": "https://usaco.guide/plat/binary-jump"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1142/problem/B",
+    "topic": "Binary Jumping",
+    "usaco_link": "https://usaco.guide/plat/binary-jump"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1843/problem/F2",
+    "topic": "Binary Jumping",
+    "usaco_link": "https://usaco.guide/plat/binary-jump"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/588/problem/E",
+    "topic": "Binary Jumping",
+    "usaco_link": "https://usaco.guide/plat/binary-jump"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/609/problem/E",
+    "topic": "Binary Jumping",
+    "usaco_link": "https://usaco.guide/plat/binary-jump"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102694/problem/C",
+    "topic": "Binary Jumping",
+    "usaco_link": "https://usaco.guide/plat/binary-jump"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1201/problem/C",
     "topic": "Binary Search",
     "usaco_link": "https://usaco.guide/silver/binary-search"
@@ -675,6 +715,26 @@
     "usaco_link": "https://usaco.guide/bronze/complete-rec"
   },
   {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1195/F",
+    "topic": "Convex Hull",
+    "usaco_link": "https://usaco.guide/plat/convex-hull"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1299/C",
+    "topic": "Convex Hull",
+    "usaco_link": "https://usaco.guide/plat/convex-hull"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1083/problem/E",
+    "topic": "Convex Hull Trick",
+    "usaco_link": "https://usaco.guide/plat/convex-hull-trick"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/660/F",
+    "topic": "Convex Hull Trick",
+    "usaco_link": "https://usaco.guide/plat/convex-hull-trick"
+  },
+  {
     "codeforces_link": "https://codeforces.com/gym/102951/problem/D",
     "topic": "Custom Comparators and Coordinate Compression",
     "usaco_link": "https://usaco.guide/silver/sorting-custom"
@@ -723,6 +783,11 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/660/F",
     "topic": "Divide & Conquer - DP",
     "usaco_link": "https://usaco.guide/plat/DC-DP"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/840/D",
+    "topic": "Divide & Conquer - SRQ",
+    "usaco_link": "https://usaco.guide/plat/DC-SRQ"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1225/problem/D",
@@ -1030,6 +1095,21 @@
     "usaco_link": "https://usaco.guide/bronze/intro-sorting"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1416/problem/D",
+    "topic": "Kruskal Reconstruction Tree",
+    "usaco_link": "https://usaco.guide/plat/kruskal-tree"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1628/problem/E",
+    "topic": "Kruskal Reconstruction Tree",
+    "usaco_link": "https://usaco.guide/plat/kruskal-tree"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1706/problem/E",
+    "topic": "Kruskal Reconstruction Tree",
+    "usaco_link": "https://usaco.guide/plat/kruskal-tree"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/977/problem/F",
     "topic": "Longest Increasing Subsequence",
     "usaco_link": "https://usaco.guide/gold/lis"
@@ -1045,6 +1125,16 @@
     "usaco_link": "https://usaco.guide/gold/lis"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/691/problem/E",
+    "topic": "Matrix Exponentiation",
+    "usaco_link": "https://usaco.guide/plat/matrix-expo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/718/C",
+    "topic": "Matrix Exponentiation",
+    "usaco_link": "https://usaco.guide/plat/matrix-expo"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/472/problem/D",
     "topic": "Minimum Spanning Trees",
     "usaco_link": "https://usaco.guide/gold/mst"
@@ -1058,6 +1148,16 @@
     "codeforces_link": "https://codeforces.com/contest/1279/problem/D",
     "topic": "Modular Arithmetic",
     "usaco_link": "https://usaco.guide/gold/modular"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1179/problem/C",
+    "topic": "More Applications of Segment Tree",
+    "usaco_link": "https://usaco.guide/plat/segtree-ext"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/104380/problem/H",
+    "topic": "More Applications of Segment Tree",
+    "usaco_link": "https://usaco.guide/plat/segtree-ext"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/2030/problem/D",
@@ -1248,6 +1348,11 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/449/D",
     "topic": "Sum over Subsets DP",
     "usaco_link": "https://usaco.guide/plat/dp-sos"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1402/problem/B",
+    "topic": "Sweep Line",
+    "usaco_link": "https://usaco.guide/plat/sweep-line"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1385/problem/E",
