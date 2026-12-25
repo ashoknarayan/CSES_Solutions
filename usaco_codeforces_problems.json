@@ -650,6 +650,21 @@
     "usaco_link": "https://usaco.guide/gold/digit-dp"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/321/problem/E",
+    "topic": "Divide & Conquer - DP",
+    "usaco_link": "https://usaco.guide/plat/DC-DP"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/868/problem/F",
+    "topic": "Divide & Conquer - DP",
+    "usaco_link": "https://usaco.guide/plat/DC-DP"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/660/F",
+    "topic": "Divide & Conquer - DP",
+    "usaco_link": "https://usaco.guide/plat/DC-DP"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1225/problem/D",
     "topic": "Divisibility",
     "usaco_link": "https://usaco.guide/gold/divisibility"
@@ -1065,6 +1080,46 @@
     "usaco_link": "https://usaco.guide/bronze/rect-geo"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1017/problem/G",
+    "topic": "Square Root Decomposition",
+    "usaco_link": "https://usaco.guide/plat/sqrt"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1178/problem/G",
+    "topic": "Square Root Decomposition",
+    "usaco_link": "https://usaco.guide/plat/sqrt"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1254/problem/D",
+    "topic": "Square Root Decomposition",
+    "usaco_link": "https://usaco.guide/plat/sqrt"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/576/problem/C",
+    "topic": "Square Root Decomposition",
+    "usaco_link": "https://usaco.guide/plat/sqrt"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/86/problem/D",
+    "topic": "Square Root Decomposition",
+    "usaco_link": "https://usaco.guide/plat/sqrt"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/877/problem/F",
+    "topic": "Square Root Decomposition",
+    "usaco_link": "https://usaco.guide/plat/sqrt"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/13/E",
+    "topic": "Square Root Decomposition",
+    "usaco_link": "https://usaco.guide/plat/sqrt"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/375/D",
+    "topic": "Square Root Decomposition",
+    "usaco_link": "https://usaco.guide/plat/sqrt"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1402/problem/A",
     "topic": "Stacks",
     "usaco_link": "https://usaco.guide/gold/stacks"
@@ -1083,6 +1138,36 @@
     "codeforces_link": "https://codeforces.com/gym/101102/problem/D",
     "topic": "Stacks",
     "usaco_link": "https://usaco.guide/gold/stacks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1208/problem/F",
+    "topic": "Sum over Subsets DP",
+    "usaco_link": "https://usaco.guide/plat/dp-sos"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1326/problem/F2",
+    "topic": "Sum over Subsets DP",
+    "usaco_link": "https://usaco.guide/plat/dp-sos"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/165/problem/E",
+    "topic": "Sum over Subsets DP",
+    "usaco_link": "https://usaco.guide/plat/dp-sos"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/383/problem/E",
+    "topic": "Sum over Subsets DP",
+    "usaco_link": "https://usaco.guide/plat/dp-sos"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/800/problem/D",
+    "topic": "Sum over Subsets DP",
+    "usaco_link": "https://usaco.guide/plat/dp-sos"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/449/D",
+    "topic": "Sum over Subsets DP",
+    "usaco_link": "https://usaco.guide/plat/dp-sos"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1385/problem/E",
@@ -1133,5 +1218,30 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/814/C",
     "topic": "Two Pointers",
     "usaco_link": "https://usaco.guide/silver/two-pointers"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1292/problem/D",
+    "topic": "Virtual Tree",
+    "usaco_link": "https://usaco.guide/plat/VT"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1923/problem/E",
+    "topic": "Virtual Tree",
+    "usaco_link": "https://usaco.guide/plat/VT"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/613/problem/D/",
+    "topic": "Virtual Tree",
+    "usaco_link": "https://usaco.guide/plat/VT"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/104128/problem/E",
+    "topic": "Virtual Tree",
+    "usaco_link": "https://usaco.guide/plat/VT"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/gymProblem/100551/D",
+    "topic": "Virtual Tree",
+    "usaco_link": "https://usaco.guide/plat/VT"
   }
 ]
