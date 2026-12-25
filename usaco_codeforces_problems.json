@@ -1005,6 +1005,26 @@
     "usaco_link": "https://usaco.guide/adv/flow-lb"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/812/problem/E",
+    "topic": "Game Theory",
+    "usaco_link": "https://usaco.guide/adv/game-theory"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/850/problem/C",
+    "topic": "Game Theory",
+    "usaco_link": "https://usaco.guide/adv/game-theory"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/768/E",
+    "topic": "Game Theory",
+    "usaco_link": "https://usaco.guide/adv/game-theory"
+  },
+  {
+    "codeforces_link": "https://ioi.contest.codeforces.com/group/32KGsXgiKA/contest/103747/problem/E",
+    "topic": "Game Theory",
+    "usaco_link": "https://usaco.guide/adv/game-theory"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/598/problem/F",
     "topic": "Geometry Primitives",
     "usaco_link": "https://usaco.guide/plat/geo-pri"
@@ -1340,6 +1360,61 @@
     "usaco_link": "https://usaco.guide/adv/matroid"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1396/problem/D",
+    "topic": "Max Suffix Query with Insertions Only",
+    "usaco_link": "https://usaco.guide/adv/springboards"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/815/problem/D",
+    "topic": "Max Suffix Query with Insertions Only",
+    "usaco_link": "https://usaco.guide/adv/springboards"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102059/problem/K",
+    "topic": "Max Suffix Query with Insertions Only",
+    "usaco_link": "https://usaco.guide/adv/springboards"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1107/problem/F",
+    "topic": "Minimum Cost Flow",
+    "usaco_link": "https://usaco.guide/adv/min-cost-flow"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1307/problem/G",
+    "topic": "Minimum Cost Flow",
+    "usaco_link": "https://usaco.guide/adv/min-cost-flow"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1316/problem/E",
+    "topic": "Minimum Cost Flow",
+    "usaco_link": "https://usaco.guide/adv/min-cost-flow"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1427/problem/G",
+    "topic": "Minimum Cost Flow",
+    "usaco_link": "https://usaco.guide/adv/min-cost-flow"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2046/problem/D",
+    "topic": "Minimum Cost Flow",
+    "usaco_link": "https://usaco.guide/adv/min-cost-flow"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/237/problem/E",
+    "topic": "Minimum Cost Flow",
+    "usaco_link": "https://usaco.guide/adv/min-cost-flow"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/802/problem/N",
+    "topic": "Minimum Cost Flow",
+    "usaco_link": "https://usaco.guide/adv/min-cost-flow"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/818/problem/G",
+    "topic": "Minimum Cost Flow",
+    "usaco_link": "https://usaco.guide/adv/min-cost-flow"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1404/problem/E",
     "topic": "Minimum Cut",
     "usaco_link": "https://usaco.guide/adv/min-cut"
@@ -1573,6 +1648,31 @@
     "codeforces_link": "https://codeforces.com/contest/616/problem/D",
     "topic": "Sliding Window",
     "usaco_link": "https://usaco.guide/gold/sliding-window"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1209/problem/H",
+    "topic": "Slope Trick",
+    "usaco_link": "https://usaco.guide/adv/slope-trick"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/802/problem/O",
+    "topic": "Slope Trick",
+    "usaco_link": "https://usaco.guide/adv/slope-trick"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/866/problem/D",
+    "topic": "Slope Trick",
+    "usaco_link": "https://usaco.guide/adv/slope-trick"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102538/problem/F",
+    "topic": "Slope Trick",
+    "usaco_link": "https://usaco.guide/adv/slope-trick"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102576/problem/C",
+    "topic": "Slope Trick",
+    "usaco_link": "https://usaco.guide/adv/slope-trick"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1923/problem/E",
