@@ -75,6 +75,91 @@
     "usaco_link": "https://usaco.guide/general/fast-io"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1017/problem/D",
+    "topic": "Intro to Bitwise Operators",
+    "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1088/problem/D",
+    "topic": "Intro to Bitwise Operators",
+    "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1338/problem/A",
+    "topic": "Intro to Bitwise Operators",
+    "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1368/problem/D",
+    "topic": "Intro to Bitwise Operators",
+    "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1556/problem/D",
+    "topic": "Intro to Bitwise Operators",
+    "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1851/problem/F",
+    "topic": "Intro to Bitwise Operators",
+    "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1872/problem/E",
+    "topic": "Intro to Bitwise Operators",
+    "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1879/problem/D",
+    "topic": "Intro to Bitwise Operators",
+    "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2185/problem/F",
+    "topic": "Intro to Bitwise Operators",
+    "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1732/C1",
+    "topic": "Intro to Bitwise Operators",
+    "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1020/problem/B",
+    "topic": "Introduction to Functional Graphs",
+    "usaco_link": "https://usaco.guide/silver/func-graphs"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1137/problem/D",
+    "topic": "Introduction to Functional Graphs",
+    "usaco_link": "https://usaco.guide/silver/func-graphs"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1291/problem/D",
+    "topic": "Introduction to Prefix Sums",
+    "usaco_link": "https://usaco.guide/silver/prefix-sums"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1398/problem/C",
+    "topic": "Introduction to Prefix Sums",
+    "usaco_link": "https://usaco.guide/silver/prefix-sums"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1826/problem/D",
+    "topic": "Introduction to Prefix Sums",
+    "usaco_link": "https://usaco.guide/silver/prefix-sums"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2008/problem/E",
+    "topic": "Introduction to Prefix Sums",
+    "usaco_link": "https://usaco.guide/silver/prefix-sums"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2026/problem/D",
+    "topic": "Introduction to Prefix Sums",
+    "usaco_link": "https://usaco.guide/silver/prefix-sums"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1209/problem/G1",
     "topic": "Introduction to Sets & Maps",
     "usaco_link": "https://usaco.guide/bronze/intro-sets"
@@ -108,5 +193,35 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/1555/B",
     "topic": "Rectangle Geometry",
     "usaco_link": "https://usaco.guide/bronze/rect-geo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1744/problem/F",
+    "topic": "Two Pointers",
+    "usaco_link": "https://usaco.guide/silver/two-pointers"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1777/problem/C",
+    "topic": "Two Pointers",
+    "usaco_link": "https://usaco.guide/silver/two-pointers"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/279/problem/B",
+    "topic": "Two Pointers",
+    "usaco_link": "https://usaco.guide/silver/two-pointers"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/702/problem/C",
+    "topic": "Two Pointers",
+    "usaco_link": "https://usaco.guide/silver/two-pointers"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/701/C",
+    "topic": "Two Pointers",
+    "usaco_link": "https://usaco.guide/silver/two-pointers"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/814/C",
+    "topic": "Two Pointers",
+    "usaco_link": "https://usaco.guide/silver/two-pointers"
   }
 ]
