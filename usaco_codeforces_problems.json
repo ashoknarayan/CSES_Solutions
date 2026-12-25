@@ -390,6 +390,51 @@
     "usaco_link": "https://usaco.guide/gold/digit-dp"
   },
   {
+    "codeforces_link": "http://codeforces.com/contest/1689/problem/C",
+    "topic": "DP on Trees - Introduction",
+    "usaco_link": "https://usaco.guide/gold/dp-trees"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1387/problem/B1",
+    "topic": "DP on Trees - Introduction",
+    "usaco_link": "https://usaco.guide/gold/dp-trees"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1394/problem/D",
+    "topic": "DP on Trees - Introduction",
+    "usaco_link": "https://usaco.guide/gold/dp-trees"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1521/problem/D",
+    "topic": "DP on Trees - Introduction",
+    "usaco_link": "https://usaco.guide/gold/dp-trees"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/161/problem/D",
+    "topic": "DP on Trees - Introduction",
+    "usaco_link": "https://usaco.guide/gold/dp-trees"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1528/A",
+    "topic": "DP on Trees - Introduction",
+    "usaco_link": "https://usaco.guide/gold/dp-trees"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/440/D",
+    "topic": "DP on Trees - Introduction",
+    "usaco_link": "https://usaco.guide/gold/dp-trees"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1187/problem/E",
+    "topic": "DP on Trees - Solving For All Roots",
+    "usaco_link": "https://usaco.guide/gold/all-roots"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1402/problem/C",
+    "topic": "DP on Trees - Solving For All Roots",
+    "usaco_link": "https://usaco.guide/gold/all-roots"
+  },
+  {
     "codeforces_link": "https://codeforces.com/problemset/problem/231/A",
     "topic": "Expected Knowledge",
     "usaco_link": "https://usaco.guide/general/expected-knowledge"
@@ -538,6 +583,21 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/1732/C1",
     "topic": "Intro to Bitwise Operators",
     "usaco_link": "https://usaco.guide/silver/intro-bitwise"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1472/problem/G",
+    "topic": "Introduction to DP",
+    "usaco_link": "https://usaco.guide/gold/intro-dp"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1082/E",
+    "topic": "Introduction to DP",
+    "usaco_link": "https://usaco.guide/gold/intro-dp"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1418/C",
+    "topic": "Introduction to DP",
+    "usaco_link": "https://usaco.guide/gold/intro-dp"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1020/problem/B",
@@ -703,6 +763,26 @@
     "codeforces_link": "https://codeforces.com/gym/101102/problem/D",
     "topic": "Stacks",
     "usaco_link": "https://usaco.guide/gold/stacks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1385/problem/E",
+    "topic": "Topological Sort",
+    "usaco_link": "https://usaco.guide/gold/toposort"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/919/problem/D",
+    "topic": "Topological Sort",
+    "usaco_link": "https://usaco.guide/gold/toposort"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1476/E",
+    "topic": "Topological Sort",
+    "usaco_link": "https://usaco.guide/gold/toposort"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/510/C",
+    "topic": "Topological Sort",
+    "usaco_link": "https://usaco.guide/gold/toposort"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1744/problem/F",
