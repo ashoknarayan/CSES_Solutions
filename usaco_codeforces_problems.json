@@ -1,5 +1,25 @@
 [
   {
+    "codeforces_link": "https://codeforces.com/contest/1006/problem/F",
+    "topic": "(Optional) Meet In The Middle",
+    "usaco_link": "https://usaco.guide/gold/meet-in-the-middle"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/888/problem/E",
+    "topic": "(Optional) Meet In The Middle",
+    "usaco_link": "https://usaco.guide/gold/meet-in-the-middle"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/912/problem/E",
+    "topic": "(Optional) Meet In The Middle",
+    "usaco_link": "https://usaco.guide/gold/meet-in-the-middle"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/585/D",
+    "topic": "(Optional) Meet In The Middle",
+    "usaco_link": "https://usaco.guide/gold/meet-in-the-middle"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/755/problem/C",
     "topic": "(Optional) Tree Diameter",
     "usaco_link": "https://usaco.guide/gold/tree-diameter"
@@ -1105,6 +1125,21 @@
     "usaco_link": "https://usaco.guide/silver/intro-tree"
   },
   {
+    "codeforces_link": "http://codeforces.com/contest/837/problem/D",
+    "topic": "Knapsack DP",
+    "usaco_link": "https://usaco.guide/gold/knapsack"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1458/problem/B",
+    "topic": "Knapsack DP",
+    "usaco_link": "https://usaco.guide/gold/knapsack"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/687/problem/C",
+    "topic": "Knapsack DP",
+    "usaco_link": "https://usaco.guide/gold/knapsack"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1416/problem/D",
     "topic": "Kruskal Reconstruction Tree",
     "usaco_link": "https://usaco.guide/plat/kruskal-tree"
@@ -1205,6 +1240,21 @@
     "usaco_link": "https://usaco.guide/silver/more-prefix-sums"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1802/problem/D",
+    "topic": "More Operations on Sorted Sets",
+    "usaco_link": "https://usaco.guide/gold/intro-sorted-sets"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/878/problem/C",
+    "topic": "More Operations on Sorted Sets",
+    "usaco_link": "https://usaco.guide/gold/intro-sorted-sets"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1474/C",
+    "topic": "More Operations on Sorted Sets",
+    "usaco_link": "https://usaco.guide/gold/intro-sorted-sets"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1355/problem/E",
     "topic": "Optimizing Unimodal Functions",
     "usaco_link": "https://usaco.guide/gold/ternary-search"
@@ -1248,6 +1298,11 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/2257/E",
     "topic": "Priority Queues",
     "usaco_link": "https://usaco.guide/silver/priority-queues"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/607/B",
+    "topic": "Range DP",
+    "usaco_link": "https://usaco.guide/gold/dp-ranges"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1216/problem/C",
