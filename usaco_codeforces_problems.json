@@ -1175,6 +1175,36 @@
     "usaco_link": "https://usaco.guide/plat/kruskal-tree"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/117/problem/E",
+    "topic": "Link Cut Tree",
+    "usaco_link": "https://usaco.guide/adv/link-cut-tree"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1172/problem/E",
+    "topic": "Link Cut Tree",
+    "usaco_link": "https://usaco.guide/adv/link-cut-tree"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1344/problem/E",
+    "topic": "Link Cut Tree",
+    "usaco_link": "https://usaco.guide/adv/link-cut-tree"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1386/problem/C",
+    "topic": "Link Cut Tree",
+    "usaco_link": "https://usaco.guide/adv/link-cut-tree"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/603/problem/E",
+    "topic": "Link Cut Tree",
+    "usaco_link": "https://usaco.guide/adv/link-cut-tree"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/101620",
+    "topic": "Link Cut Tree",
+    "usaco_link": "https://usaco.guide/adv/link-cut-tree"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/977/problem/F",
     "topic": "Longest Increasing Subsequence",
     "usaco_link": "https://usaco.guide/gold/lis"
@@ -1198,6 +1228,16 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/718/C",
     "topic": "Matrix Exponentiation",
     "usaco_link": "https://usaco.guide/plat/matrix-expo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2085/problem/D",
+    "topic": "Matroids",
+    "usaco_link": "https://usaco.guide/adv/matroid"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/104832/problem/J",
+    "topic": "Matroids",
+    "usaco_link": "https://usaco.guide/adv/matroid"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/472/problem/D",
@@ -1325,6 +1365,26 @@
     "usaco_link": "https://usaco.guide/silver/priority-queues"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/364/problem/D",
+    "topic": "Randomness",
+    "usaco_link": "https://usaco.guide/adv/random"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/442/problem/E",
+    "topic": "Randomness",
+    "usaco_link": "https://usaco.guide/adv/random"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/444/B",
+    "topic": "Randomness",
+    "usaco_link": "https://usaco.guide/adv/random"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/840/D",
+    "topic": "Randomness",
+    "usaco_link": "https://usaco.guide/adv/random"
+  },
+  {
     "codeforces_link": "https://codeforces.com/problemset/problem/607/B",
     "topic": "Range DP",
     "usaco_link": "https://usaco.guide/gold/dp-ranges"
@@ -1428,6 +1488,41 @@
     "codeforces_link": "https://codeforces.com/gym/101102/problem/D",
     "topic": "Stacks",
     "usaco_link": "https://usaco.guide/gold/stacks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1239/problem/D",
+    "topic": "Strongly Connected Components",
+    "usaco_link": "https://usaco.guide/adv/SCC"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1475/problem/F",
+    "topic": "Strongly Connected Components",
+    "usaco_link": "https://usaco.guide/adv/SCC"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1534/problem/F2",
+    "topic": "Strongly Connected Components",
+    "usaco_link": "https://usaco.guide/adv/SCC"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/776/problem/D",
+    "topic": "Strongly Connected Components",
+    "usaco_link": "https://usaco.guide/adv/SCC"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1089/H",
+    "topic": "Strongly Connected Components",
+    "usaco_link": "https://usaco.guide/adv/SCC"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1903/F",
+    "topic": "Strongly Connected Components",
+    "usaco_link": "https://usaco.guide/adv/SCC"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/894/E",
+    "topic": "Strongly Connected Components",
+    "usaco_link": "https://usaco.guide/adv/SCC"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1208/problem/F",
