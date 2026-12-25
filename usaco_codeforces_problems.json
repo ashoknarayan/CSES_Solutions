@@ -785,6 +785,21 @@
     "usaco_link": "https://usaco.guide/plat/convex-hull-trick"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1197/problem/E",
+    "topic": "Counting Minimums with Segment Tree",
+    "usaco_link": "https://usaco.guide/adv/count-min"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/997/problem/E",
+    "topic": "Counting Minimums with Segment Tree",
+    "usaco_link": "https://usaco.guide/adv/count-min"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102621/problem/L",
+    "topic": "Counting Minimums with Segment Tree",
+    "usaco_link": "https://usaco.guide/adv/count-min"
+  },
+  {
     "codeforces_link": "https://codeforces.com/gym/100513/problem/L",
     "topic": "Critical",
     "usaco_link": "https://usaco.guide/adv/critical"
@@ -1420,6 +1435,41 @@
     "usaco_link": "https://usaco.guide/gold/intro-sorted-sets"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1140/problem/F",
+    "topic": "Offline Deletion",
+    "usaco_link": "https://usaco.guide/adv/offline-del"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1217/problem/F",
+    "topic": "Offline Deletion",
+    "usaco_link": "https://usaco.guide/adv/offline-del"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1386/problem/C",
+    "topic": "Offline Deletion",
+    "usaco_link": "https://usaco.guide/adv/offline-del"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/601/problem/E",
+    "topic": "Offline Deletion",
+    "usaco_link": "https://usaco.guide/adv/offline-del"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/891/problem/C",
+    "topic": "Offline Deletion",
+    "usaco_link": "https://usaco.guide/adv/offline-del"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/100551/problem/A",
+    "topic": "Offline Deletion",
+    "usaco_link": "https://usaco.guide/adv/offline-del"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/100551/problem/E",
+    "topic": "Offline Deletion",
+    "usaco_link": "https://usaco.guide/adv/offline-del"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1355/problem/E",
     "topic": "Optimizing Unimodal Functions",
     "usaco_link": "https://usaco.guide/gold/ternary-search"
@@ -1738,5 +1788,45 @@
     "codeforces_link": "https://codeforces.com/problemset/gymProblem/100551/D",
     "topic": "Virtual Tree",
     "usaco_link": "https://usaco.guide/plat/VT"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1100/problem/F",
+    "topic": "XOR Basis",
+    "usaco_link": "https://usaco.guide/adv/xor-basis"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1101/problem/G",
+    "topic": "XOR Basis",
+    "usaco_link": "https://usaco.guide/adv/xor-basis"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1299/problem/D",
+    "topic": "XOR Basis",
+    "usaco_link": "https://usaco.guide/adv/xor-basis"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1336/problem/E1",
+    "topic": "XOR Basis",
+    "usaco_link": "https://usaco.guide/adv/xor-basis"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1778/problem/E",
+    "topic": "XOR Basis",
+    "usaco_link": "https://usaco.guide/adv/xor-basis"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1902/problem/F",
+    "topic": "XOR Basis",
+    "usaco_link": "https://usaco.guide/adv/xor-basis"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102331/problem/E",
+    "topic": "XOR Basis",
+    "usaco_link": "https://usaco.guide/adv/xor-basis"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1427/E",
+    "topic": "XOR Basis",
+    "usaco_link": "https://usaco.guide/adv/xor-basis"
   }
 ]
