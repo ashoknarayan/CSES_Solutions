@@ -1,5 +1,15 @@
 [
   {
+    "codeforces_link": "https://codeforces.com/contest/755/problem/C",
+    "topic": "(Optional) Tree Diameter",
+    "usaco_link": "https://usaco.guide/gold/tree-diameter"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/104536/problem/F",
+    "topic": "(Optional) Tree Diameter",
+    "usaco_link": "https://usaco.guide/gold/tree-diameter"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1772/problem/D",
     "topic": "Additional Practice for USACO Bronze",
     "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
@@ -38,6 +48,201 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/1914/C",
     "topic": "Additional Practice for USACO Bronze",
     "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1108/problem/F",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1114/problem/D",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1225/problem/E",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1509/problem/C",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1637/problem/D",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1666/problem/F",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1783/problem/D",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1810/problem/E",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1824/problem/B2",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1886/problem/D",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1904/problem/D2",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1918/problem/D",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1945/problem/G",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1970/problem/C3",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2021/problem/E2",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2027/problem/D2",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2040/problem/E",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2041/problem/C",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2057/problem/E1",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2176/problem/D",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2207/problem/E2",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2229/problem/F",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2238/problem/E",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2244/problem/G",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2260/problem/D",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2266/problem/E",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/626/problem/F",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/781/problem/C",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/835/problem/D",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/839/problem/C",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/103886/problem/E",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/103886/problem/L",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1525/C",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1582/F1",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1606/E",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1713/E",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1842/C",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/2064/E",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/906/D",
+    "topic": "Additional Practice for USACO Gold",
+    "usaco_link": "https://usaco.guide/gold/gold-conclusion"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1077/problem/D",
@@ -765,6 +970,11 @@
     "usaco_link": "https://usaco.guide/gold/mst"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1279/problem/D",
+    "topic": "Modular Arithmetic",
+    "usaco_link": "https://usaco.guide/gold/modular"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/2030/problem/D",
     "topic": "More on Prefix Sums",
     "usaco_link": "https://usaco.guide/silver/more-prefix-sums"
@@ -798,6 +1008,26 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/1722/E",
     "topic": "More on Prefix Sums",
     "usaco_link": "https://usaco.guide/silver/more-prefix-sums"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1355/problem/E",
+    "topic": "Optimizing Unimodal Functions",
+    "usaco_link": "https://usaco.guide/gold/ternary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/2063/D",
+    "topic": "Optimizing Unimodal Functions",
+    "usaco_link": "https://usaco.guide/gold/ternary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/427/E",
+    "topic": "Optimizing Unimodal Functions",
+    "usaco_link": "https://usaco.guide/gold/ternary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/626/E",
+    "topic": "Optimizing Unimodal Functions",
+    "usaco_link": "https://usaco.guide/gold/ternary-search"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1428/problem/E",
