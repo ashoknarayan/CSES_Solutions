@@ -35,6 +35,26 @@
     "usaco_link": "https://usaco.guide/gold/tree-diameter"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1101/problem/F",
+    "topic": "Additional DP Optimizations and Techniques",
+    "usaco_link": "https://usaco.guide/adv/dp-more"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1515/problem/E",
+    "topic": "Additional DP Optimizations and Techniques",
+    "usaco_link": "https://usaco.guide/adv/dp-more"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/group/R2SERIff4f/contest/213171/problem/R",
+    "topic": "Additional DP Optimizations and Techniques",
+    "usaco_link": "https://usaco.guide/adv/dp-more"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/704/B",
+    "topic": "Additional DP Optimizations and Techniques",
+    "usaco_link": "https://usaco.guide/adv/dp-more"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1772/problem/D",
     "topic": "Additional Practice for USACO Bronze",
     "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
@@ -675,6 +695,11 @@
     "usaco_link": "https://usaco.guide/bronze/casework"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1924/problem/D",
+    "topic": "Catalan Numbers",
+    "usaco_link": "https://usaco.guide/adv/catalan"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1140/problem/G",
     "topic": "Centroid Decomposition",
     "usaco_link": "https://usaco.guide/plat/centroid"
@@ -913,6 +938,26 @@
     "codeforces_link": "https://codeforces.com/contest/1365/problem/D",
     "topic": "Flood Fill",
     "usaco_link": "https://usaco.guide/silver/flood-fill"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1416/problem/F",
+    "topic": "Flow with Lower Bounds",
+    "usaco_link": "https://usaco.guide/adv/flow-lb"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/704/problem/D",
+    "topic": "Flow with Lower Bounds",
+    "usaco_link": "https://usaco.guide/adv/flow-lb"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/708/problem/D",
+    "topic": "Flow with Lower Bounds",
+    "usaco_link": "https://usaco.guide/adv/flow-lb"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102156/problem/C",
+    "topic": "Flow with Lower Bounds",
+    "usaco_link": "https://usaco.guide/adv/flow-lb"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/598/problem/F",
@@ -1263,6 +1308,11 @@
     "codeforces_link": "https://codeforces.com/gym/104380/problem/H",
     "topic": "More Applications of Segment Tree",
     "usaco_link": "https://usaco.guide/plat/segtree-ext"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/103329/problem/F",
+    "topic": "More Complex Operations Using FFT",
+    "usaco_link": "https://usaco.guide/adv/fft-ext"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/2030/problem/D",
