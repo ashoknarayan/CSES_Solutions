@@ -1,13 +1,43 @@
 [
   {
-    "codeforces_link": "https://codeforces.com/contest/546/problem/D",
-    "topic": "Fast Input & Output",
-    "usaco_link": "https://usaco.guide/general/fast-io"
+    "codeforces_link": "https://codeforces.com/contest/1772/problem/D",
+    "topic": "Additional Practice for USACO Bronze",
+    "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
   },
   {
-    "codeforces_link": "https://codeforces.com/problemset/problem/4/A",
-    "topic": "Expected Knowledge",
-    "usaco_link": "https://usaco.guide/general/expected-knowledge"
+    "codeforces_link": "https://codeforces.com/contest/2292/problem/B",
+    "topic": "Additional Practice for USACO Bronze",
+    "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1560/B",
+    "topic": "Additional Practice for USACO Bronze",
+    "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1566/B",
+    "topic": "Additional Practice for USACO Bronze",
+    "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1593/A",
+    "topic": "Additional Practice for USACO Bronze",
+    "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1624/D",
+    "topic": "Additional Practice for USACO Bronze",
+    "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1873/G",
+    "topic": "Additional Practice for USACO Bronze",
+    "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1914/C",
+    "topic": "Additional Practice for USACO Bronze",
+    "usaco_link": "https://usaco.guide/bronze/bronze-conclusion"
   },
   {
     "codeforces_link": "https://codeforces.com/problemset/problem/231/A",
@@ -15,8 +45,53 @@
     "usaco_link": "https://usaco.guide/general/expected-knowledge"
   },
   {
+    "codeforces_link": "https://codeforces.com/problemset/problem/4/A",
+    "topic": "Expected Knowledge",
+    "usaco_link": "https://usaco.guide/general/expected-knowledge"
+  },
+  {
     "codeforces_link": "https://codeforces.com/problemset/problem/546/A",
     "topic": "Expected Knowledge",
     "usaco_link": "https://usaco.guide/general/expected-knowledge"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/546/problem/D",
+    "topic": "Fast Input & Output",
+    "usaco_link": "https://usaco.guide/general/fast-io"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1209/problem/G1",
+    "topic": "Introduction to Sets & Maps",
+    "usaco_link": "https://usaco.guide/bronze/intro-sets"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/831/problem/C",
+    "topic": "Introduction to Sets & Maps",
+    "usaco_link": "https://usaco.guide/bronze/intro-sets"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1808/problem/B",
+    "topic": "Introduction to Sorting",
+    "usaco_link": "https://usaco.guide/bronze/intro-sorting"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/863/problem/B",
+    "topic": "Introduction to Sorting",
+    "usaco_link": "https://usaco.guide/bronze/intro-sorting"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/104520/problem/H",
+    "topic": "Introduction to Sorting",
+    "usaco_link": "https://usaco.guide/bronze/intro-sorting"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1216/problem/C",
+    "topic": "Rectangle Geometry",
+    "usaco_link": "https://usaco.guide/bronze/rect-geo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1555/B",
+    "topic": "Rectangle Geometry",
+    "usaco_link": "https://usaco.guide/bronze/rect-geo"
   }
 ]
