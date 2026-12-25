@@ -345,9 +345,64 @@
     "usaco_link": "https://usaco.guide/silver/binary-search-sorted-array"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1043/problem/F",
+    "topic": "Bitmask DP",
+    "usaco_link": "https://usaco.guide/gold/dp-bitmasks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1103/problem/D",
+    "topic": "Bitmask DP",
+    "usaco_link": "https://usaco.guide/gold/dp-bitmasks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1148/problem/G",
+    "topic": "Bitmask DP",
+    "usaco_link": "https://usaco.guide/gold/dp-bitmasks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1292/problem/F",
+    "topic": "Bitmask DP",
+    "usaco_link": "https://usaco.guide/gold/dp-bitmasks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1316/problem/E",
+    "topic": "Bitmask DP",
+    "usaco_link": "https://usaco.guide/gold/dp-bitmasks"
+  },
+  {
     "codeforces_link": "https://codeforces.com/problemset/problem/581/D",
     "topic": "Casework",
     "usaco_link": "https://usaco.guide/bronze/casework"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1462/problem/E2",
+    "topic": "Combinatorics",
+    "usaco_link": "https://usaco.guide/gold/combo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1929/problem/F",
+    "topic": "Combinatorics",
+    "usaco_link": "https://usaco.guide/gold/combo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/2171/problem/G",
+    "topic": "Combinatorics",
+    "usaco_link": "https://usaco.guide/gold/combo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/104520/problem/K",
+    "topic": "Combinatorics",
+    "usaco_link": "https://usaco.guide/gold/combo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/2211/D",
+    "topic": "Combinatorics",
+    "usaco_link": "https://usaco.guide/gold/combo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/888/D",
+    "topic": "Combinatorics",
+    "usaco_link": "https://usaco.guide/gold/combo"
   },
   {
     "codeforces_link": "https://codeforces.com/problemset/problem/581/D",
@@ -388,6 +443,31 @@
     "codeforces_link": "https://codeforces.com/gym/100886/problem/G",
     "topic": "Digit DP",
     "usaco_link": "https://usaco.guide/gold/digit-dp"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1225/problem/D",
+    "topic": "Divisibility",
+    "usaco_link": "https://usaco.guide/gold/divisibility"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1349/problem/A",
+    "topic": "Divisibility",
+    "usaco_link": "https://usaco.guide/gold/divisibility"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1499/problem/D",
+    "topic": "Divisibility",
+    "usaco_link": "https://usaco.guide/gold/divisibility"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1514/C",
+    "topic": "Divisibility",
+    "usaco_link": "https://usaco.guide/gold/divisibility"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1536/C",
+    "topic": "Divisibility",
+    "usaco_link": "https://usaco.guide/gold/divisibility"
   },
   {
     "codeforces_link": "http://codeforces.com/contest/1689/problem/C",
@@ -673,6 +753,16 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/10/D",
     "topic": "Longest Increasing Subsequence",
     "usaco_link": "https://usaco.guide/gold/lis"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/472/problem/D",
+    "topic": "Minimum Spanning Trees",
+    "usaco_link": "https://usaco.guide/gold/mst"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1513/D",
+    "topic": "Minimum Spanning Trees",
+    "usaco_link": "https://usaco.guide/gold/mst"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/2030/problem/D",
