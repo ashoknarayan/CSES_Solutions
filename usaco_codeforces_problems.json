@@ -895,6 +895,11 @@
     "usaco_link": "https://usaco.guide/gold/divisibility"
   },
   {
+    "codeforces_link": "https://codeforces.com/problemset/problem/845/F",
+    "topic": "DP on Broken Profile",
+    "usaco_link": "https://usaco.guide/adv/dp-broken-profile"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1280/problem/D",
     "topic": "DP on Trees - Combining Subtrees",
     "usaco_link": "https://usaco.guide/adv/comb-sub"
@@ -1218,6 +1223,11 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/1418/C",
     "topic": "Introduction to DP",
     "usaco_link": "https://usaco.guide/gold/intro-dp"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/632/E",
+    "topic": "Introduction to Fast Fourier Transform",
+    "usaco_link": "https://usaco.guide/adv/fft"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1020/problem/B",
@@ -1603,6 +1613,16 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/626/E",
     "topic": "Optimizing Unimodal Functions",
     "usaco_link": "https://usaco.guide/gold/ternary-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1403/problem/A",
+    "topic": "Persistent Data Structures",
+    "usaco_link": "https://usaco.guide/adv/persistent"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/522/D",
+    "topic": "Persistent Data Structures",
+    "usaco_link": "https://usaco.guide/adv/persistent"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1181/problem/D",
