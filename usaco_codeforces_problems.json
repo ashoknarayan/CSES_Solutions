@@ -1350,6 +1350,16 @@
     "usaco_link": "https://usaco.guide/plat/matrix-expo"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1284/problem/G",
+    "topic": "Matroid Intersection",
+    "usaco_link": "https://usaco.guide/adv/matroid-isect"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102156/problem/D",
+    "topic": "Matroid Intersection",
+    "usaco_link": "https://usaco.guide/adv/matroid-isect"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/2085/problem/D",
     "topic": "Matroids",
     "usaco_link": "https://usaco.guide/adv/matroid"
@@ -1743,6 +1753,126 @@
     "codeforces_link": "https://codeforces.com/gym/101102/problem/D",
     "topic": "Stacks",
     "usaco_link": "https://usaco.guide/gold/stacks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1051/problem/E",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1055/problem/F",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1080/problem/E",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1202/problem/E",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1313/problem/E",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1326/problem/D2",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/17/problem/E",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/37/problem/C",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/888/problem/G",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/963/problem/D",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/965/problem/E",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/432/D",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/665/E",
+    "topic": "String Searching",
+    "usaco_link": "https://usaco.guide/adv/string-search"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1037/problem/H",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1063/problem/F",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1073/problem/G",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1081/problem/H",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1207/problem/G",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/235/problem/C",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/547/problem/E",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/653/problem/F",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/932/problem/G",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/edu/course/2/lesson/2/2/practice/contest/269103/problem/A",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102129/problem/I",
+    "topic": "String Suffix Structures",
+    "usaco_link": "https://usaco.guide/adv/string-suffix"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1239/problem/D",
