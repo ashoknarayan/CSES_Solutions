@@ -785,6 +785,16 @@
     "usaco_link": "https://usaco.guide/plat/convex-hull-trick"
   },
   {
+    "codeforces_link": "https://codeforces.com/gym/100513/problem/L",
+    "topic": "Critical",
+    "usaco_link": "https://usaco.guide/adv/critical"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/982/F",
+    "topic": "Critical",
+    "usaco_link": "https://usaco.guide/adv/critical"
+  },
+  {
     "codeforces_link": "https://codeforces.com/gym/102951/problem/D",
     "topic": "Custom Comparators and Coordinate Compression",
     "usaco_link": "https://usaco.guide/silver/sorting-custom"
@@ -868,6 +878,26 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/1536/C",
     "topic": "Divisibility",
     "usaco_link": "https://usaco.guide/gold/divisibility"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1280/problem/D",
+    "topic": "DP on Trees - Combining Subtrees",
+    "usaco_link": "https://usaco.guide/adv/comb-sub"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/735/problem/E",
+    "topic": "DP on Trees - Combining Subtrees",
+    "usaco_link": "https://usaco.guide/adv/comb-sub"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/815/problem/C",
+    "topic": "DP on Trees - Combining Subtrees",
+    "usaco_link": "https://usaco.guide/adv/comb-sub"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/103886/problem/Q",
+    "topic": "DP on Trees - Combining Subtrees",
+    "usaco_link": "https://usaco.guide/adv/comb-sub"
   },
   {
     "codeforces_link": "http://codeforces.com/contest/1689/problem/C",
@@ -1220,6 +1250,16 @@
     "usaco_link": "https://usaco.guide/plat/kruskal-tree"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1279/problem/F",
+    "topic": "Lagrangian Relaxation",
+    "usaco_link": "https://usaco.guide/adv/lagrange"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1661/F",
+    "topic": "Lagrangian Relaxation",
+    "usaco_link": "https://usaco.guide/adv/lagrange"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/117/problem/E",
     "topic": "Link Cut Tree",
     "usaco_link": "https://usaco.guide/adv/link-cut-tree"
@@ -1283,6 +1323,21 @@
     "codeforces_link": "https://codeforces.com/gym/104832/problem/J",
     "topic": "Matroids",
     "usaco_link": "https://usaco.guide/adv/matroid"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1404/problem/E",
+    "topic": "Minimum Cut",
+    "usaco_link": "https://usaco.guide/adv/min-cut"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/724/E",
+    "topic": "Minimum Cut",
+    "usaco_link": "https://usaco.guide/adv/min-cut"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/808/F",
+    "topic": "Minimum Cut",
+    "usaco_link": "https://usaco.guide/adv/min-cut"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/472/problem/D",
