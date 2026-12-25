@@ -380,6 +380,16 @@
     "usaco_link": "https://usaco.guide/silver/sorting-custom"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/628/problem/D",
+    "topic": "Digit DP",
+    "usaco_link": "https://usaco.guide/gold/digit-dp"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/100886/problem/G",
+    "topic": "Digit DP",
+    "usaco_link": "https://usaco.guide/gold/digit-dp"
+  },
+  {
     "codeforces_link": "https://codeforces.com/problemset/problem/231/A",
     "topic": "Expected Knowledge",
     "usaco_link": "https://usaco.guide/general/expected-knowledge"
@@ -453,6 +463,31 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/1158/A",
     "topic": "Greedy Algorithms with Sorting",
     "usaco_link": "https://usaco.guide/silver/greedy-sorting"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1418/problem/G",
+    "topic": "Hashing",
+    "usaco_link": "https://usaco.guide/gold/hashing"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1830/problem/C",
+    "topic": "Hashing",
+    "usaco_link": "https://usaco.guide/gold/hashing"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/822/problem/E",
+    "topic": "Hashing",
+    "usaco_link": "https://usaco.guide/gold/hashing"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/104048/problem/K",
+    "topic": "Hashing",
+    "usaco_link": "https://usaco.guide/gold/hashing"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/1056/E",
+    "topic": "Hashing",
+    "usaco_link": "https://usaco.guide/gold/hashing"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1017/problem/D",
@@ -565,6 +600,21 @@
     "usaco_link": "https://usaco.guide/bronze/intro-sorting"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/977/problem/F",
+    "topic": "Longest Increasing Subsequence",
+    "usaco_link": "https://usaco.guide/gold/lis"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/102951/problem/C",
+    "topic": "Longest Increasing Subsequence",
+    "usaco_link": "https://usaco.guide/gold/lis"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/10/D",
+    "topic": "Longest Increasing Subsequence",
+    "usaco_link": "https://usaco.guide/gold/lis"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/2030/problem/D",
     "topic": "More on Prefix Sums",
     "usaco_link": "https://usaco.guide/silver/more-prefix-sums"
@@ -633,6 +683,26 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/1555/B",
     "topic": "Rectangle Geometry",
     "usaco_link": "https://usaco.guide/bronze/rect-geo"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1402/problem/A",
+    "topic": "Stacks",
+    "usaco_link": "https://usaco.guide/gold/stacks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1483/problem/C",
+    "topic": "Stacks",
+    "usaco_link": "https://usaco.guide/gold/stacks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/547/problem/B",
+    "topic": "Stacks",
+    "usaco_link": "https://usaco.guide/gold/stacks"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/101102/problem/D",
+    "topic": "Stacks",
+    "usaco_link": "https://usaco.guide/gold/stacks"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1744/problem/F",
