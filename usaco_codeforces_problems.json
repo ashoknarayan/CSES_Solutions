@@ -1,5 +1,10 @@
 [
   {
+    "codeforces_link": "https://codeforces.com/contest/1444/problem/D",
+    "topic": "(Optional) Bitsets",
+    "usaco_link": "https://usaco.guide/plat/bitsets"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1006/problem/F",
     "topic": "(Optional) Meet In The Middle",
     "usaco_link": "https://usaco.guide/gold/meet-in-the-middle"
@@ -910,6 +915,16 @@
     "usaco_link": "https://usaco.guide/silver/flood-fill"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/598/problem/F",
+    "topic": "Geometry Primitives",
+    "usaco_link": "https://usaco.guide/plat/geo-pri"
+  },
+  {
+    "codeforces_link": "https://ioi.contest.codeforces.com/group/32KGsXgiKA/contest/103699/problem/A",
+    "topic": "Geometry Primitives",
+    "usaco_link": "https://usaco.guide/plat/geo-pri"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1387/problem/A",
     "topic": "Graph Traversal",
     "usaco_link": "https://usaco.guide/silver/graph-traversal"
@@ -1313,6 +1328,11 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/607/B",
     "topic": "Range DP",
     "usaco_link": "https://usaco.guide/gold/dp-ranges"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/838/problem/B",
+    "topic": "Range Update Range Query",
+    "usaco_link": "https://usaco.guide/plat/RURQ"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1216/problem/C",
