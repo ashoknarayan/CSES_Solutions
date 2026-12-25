@@ -960,6 +960,36 @@
     "usaco_link": "https://usaco.guide/gold/all-roots"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1392/problem/I",
+    "topic": "Euler's Formula",
+    "usaco_link": "https://usaco.guide/adv/eulers-formula"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/gym/100453",
+    "topic": "Euler's Formula",
+    "usaco_link": "https://usaco.guide/adv/eulers-formula"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1361/problem/C",
+    "topic": "Eulerian Tours",
+    "usaco_link": "https://usaco.guide/adv/eulerian-tours"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1981/problem/D",
+    "topic": "Eulerian Tours",
+    "usaco_link": "https://usaco.guide/adv/eulerian-tours"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/528/problem/C",
+    "topic": "Eulerian Tours",
+    "usaco_link": "https://usaco.guide/adv/eulerian-tours"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/508/D",
+    "topic": "Eulerian Tours",
+    "usaco_link": "https://usaco.guide/adv/eulerian-tours"
+  },
+  {
     "codeforces_link": "https://codeforces.com/problemset/problem/231/A",
     "topic": "Expected Knowledge",
     "usaco_link": "https://usaco.guide/general/expected-knowledge"
@@ -1645,6 +1675,36 @@
     "usaco_link": "https://usaco.guide/bronze/rect-geo"
   },
   {
+    "codeforces_link": "https://codeforces.com/contest/1572/problem/F",
+    "topic": "Segment Tree Beats",
+    "usaco_link": "https://usaco.guide/adv/segtree-beats"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/679/problem/E",
+    "topic": "Segment Tree Beats",
+    "usaco_link": "https://usaco.guide/adv/segtree-beats"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/855/problem/F",
+    "topic": "Segment Tree Beats",
+    "usaco_link": "https://usaco.guide/adv/segtree-beats"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/438/D",
+    "topic": "Segment Tree Beats",
+    "usaco_link": "https://usaco.guide/adv/segtree-beats"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/453/E",
+    "topic": "Segment Tree Beats",
+    "usaco_link": "https://usaco.guide/adv/segtree-beats"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/problemset/problem/793/F",
+    "topic": "Segment Tree Beats",
+    "usaco_link": "https://usaco.guide/adv/segtree-beats"
+  },
+  {
     "codeforces_link": "https://codeforces.com/contest/1627/problem/E",
     "topic": "Shortest Paths with Non-Negative Edge Weights",
     "usaco_link": "https://usaco.guide/gold/shortest-paths"
@@ -1908,6 +1968,11 @@
     "codeforces_link": "https://codeforces.com/problemset/problem/894/E",
     "topic": "Strongly Connected Components",
     "usaco_link": "https://usaco.guide/adv/SCC"
+  },
+  {
+    "codeforces_link": "https://codeforces.com/contest/1090/problem/J",
+    "topic": "Suffix Array",
+    "usaco_link": "https://usaco.guide/adv/suffix-array"
   },
   {
     "codeforces_link": "https://codeforces.com/contest/1208/problem/F",
